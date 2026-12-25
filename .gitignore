@@ -1,0 +1,5 @@
+model/
+.venv/
+examples/*.png
+__pycache__/
+*.pyc
